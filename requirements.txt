@@ -1,0 +1,7 @@
+python-decouple
+fastapi[standard]
+opencv-python
+pymongo
+insightface
+onnxruntime
+geopy
